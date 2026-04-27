@@ -25,4 +25,4 @@ cp config.local.php.example config.local.php
 
 ## Deploy on `codd`
 
-Upload this entire folder under your web-visible path (typically `~/public_html/...`).
+Upload this entire folder under your web-visible path (typically `~campus-id/<your-folder>/...`).
