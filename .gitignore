@@ -1,0 +1,5 @@
+# Never commit local secrets for a public repo
+config.local.php
+
+# macOS noise
+.DS_Store

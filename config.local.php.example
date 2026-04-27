@@ -1,0 +1,16 @@
+<?php
+/**
+ * Local-only credentials (DO NOT COMMIT)
+ *
+ * Copy this file to: config.local.php
+ *   cp config.local.php.example config.local.php
+ *
+ * Then edit config.local.php with your real values for codd.
+ */
+
+return [
+  'db_host' => 'localhost',
+  'db_user' => 'YOUR_GSU_USERNAME',
+  'db_pass' => 'YOUR_MYSQL_PASSWORD',
+  'db_name' => 'YOUR_ASSIGNED_DB_NAME', // on codd this is often your GSU username
+];
